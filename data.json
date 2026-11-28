@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T22:30:39Z",
+  "updated": "2026-11-28T23:00:42Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -311,11 +311,7 @@
       {
         "name": "Jack Daniel's 12 Year",
         "msrp": 99.99,
-        "lowest": {
-          "price": "$219.99",
-          "store": "Hi Proof",
-          "url": "https://www.hiproof.com/products/jack-daniel-s-12-year-old-tennessee-whiskey-batch-4-750ml-limit-1"
-        }
+        "lowest": null
       },
       {
         "name": "Jack Daniel's 14 Year",
