@@ -1,5 +1,5 @@
 {
-  "updated": "2026-11-28T21:30:49Z",
+  "updated": "2026-11-28T22:01:14Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -306,17 +306,29 @@
       {
         "name": "Jack Daniel's 10 Year",
         "msrp": 89.99,
-        "lowest": null
+        "lowest": {
+          "price": "$139.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/jack-daniel-s-10-year-old-tennessee-whiskey-batch-5-750ml-limit-1-copy"
+        }
       },
       {
         "name": "Jack Daniel's 12 Year",
         "msrp": 99.99,
-        "lowest": null
+        "lowest": {
+          "price": "$219.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/jack-daniel-s-12-year-old-tennessee-whiskey-batch-4-750ml-limit-1"
+        }
       },
       {
         "name": "Jack Daniel's 14 Year",
         "msrp": 149.99,
-        "lowest": null
+        "lowest": {
+          "price": "$449.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/jack-daniel-s-14-year-old-tennessee-whiskey-batch-2-750ml"
+        }
       },
       {
         "name": "Redwood Empire Hyperion",
