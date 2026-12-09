@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-09T17:01:10Z",
+  "updated": "2026-12-09T17:30:43Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -255,7 +255,11 @@
       {
         "name": "William Larue Weller",
         "msrp": 154.99,
-        "lowest": null
+        "lowest": {
+          "price": "$1,099.99",
+          "store": "Royal Food & Liquor",
+          "url": "https://royalfoodliquor.com/shop/product/william-larue-weller-bourbon/56f1f6ef69702d2788530100?option-id=c14ea9528f331571b714ff4f25b2efdf29e30c679604bad8d2a4c10734e4e491"
+        }
       },
       {
         "name": "Eagle Rare 12",
