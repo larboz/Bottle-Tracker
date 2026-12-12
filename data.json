@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-12T15:30:48Z",
+  "updated": "2026-12-12T16:00:46Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -124,6 +124,16 @@
     {
       "name": "Remus Repeal Reserve Ix Bourbon",
       "bottle": "Remus Repeal Reserve IX",
+      "store": "Garfield's Beverage",
+      "url": "https://garfieldsbeverage.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=351292a2f4732e006390b54b1fdfaa4f9ae743d957e3b00c4afad885e15ec157",
+      "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
+      "price": "$79.99",
+      "size": "750 mL",
+      "since": "2026-12-12T16:00:46Z"
+    },
+    {
+      "name": "Remus Repeal Reserve Ix Bourbon",
+      "bottle": "Remus Repeal Reserve IX",
       "store": "Joe's Beverage Warehouse",
       "url": "https://joesbev.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3",
       "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
@@ -218,9 +228,9 @@
         "name": "Weller Single Barrel",
         "msrp": 59.99,
         "lowest": {
-          "price": "$769.99",
-          "store": "Royal Food & Liquor",
-          "url": "https://royalfoodliquor.com/shop/product/weller-single-barrel-750-ml/686be72eaaba40466f4b2715?option-id=008071c44cf5f679b21835a056ce2683fe6302ecf415a89629dd970fe60711ea"
+          "price": "$194.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/weller-antique-107-wheated-bourbon-whiskey-750ml-spend-130-sazerac-get-it-for-59-99-copy"
         }
       },
       {
@@ -287,9 +297,9 @@
         "name": "Taylor Single Barrel",
         "msrp": 79.99,
         "lowest": {
-          "price": "$219.99",
-          "store": "Royal Food & Liquor",
-          "url": "https://royalfoodliquor.com/shop/product/eh-taylor-single-barrel-750-ml/686be8888ccb4c3f9202699d?option-id=2720995185c12b4a715aba629f1863633bebe714d16d8714686d8c4200cc229a"
+          "price": "$139.99",
+          "store": "Remedy Liquor",
+          "url": "https://www.remedyliquor.com/products/e-h-taylor-sgl-barl-wsky"
         }
       },
       {
@@ -391,9 +401,9 @@
         "name": "Remus Repeal Reserve IX",
         "msrp": 99.99,
         "lowest": {
-          "price": "$79.99",
-          "store": "Joe's Beverage Warehouse",
-          "url": "https://joesbev.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3"
+          "price": "$42.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/george-remus-repeal-reserve-series-ix-straight-bourbon-whiskey-remus-indiana-usa-750ml"
         }
       },
       {
@@ -455,9 +465,9 @@
         "name": "Jimmy Red Bottled in Bond",
         "msrp": 79.99,
         "lowest": {
-          "price": "$72.99",
-          "store": "Rockton Spirits",
-          "url": "https://rocktonspirits.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=1a7a425a973218f6b15e72d29c21cc2461c85e2e3f5130fadb0709cdac11c919"
+          "price": "$67.99",
+          "store": "Remedy Liquor",
+          "url": "https://www.remedyliquor.com/products/jimmy-red-bourbon-straight-bottled-in-bond-south-carolina-750ml"
         }
       },
       {
