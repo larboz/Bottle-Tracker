@@ -96,3 +96,4 @@
 2026-12-12 00:21 CST | +2 new: Barrell Craft Rye Armagnac Cask Finish Blend 1A01; Meikle Toir Cask Strength 7 Year Peated Chinquapin Virgin Oak Single Cask Single Malt Scotch | -2 gone
 2026-12-12 23:01 CST | +4 new: Bacardi Coconut Rum; Very Olde Saint Nick Immaculata Bourbon 2026; Penelope Bourbon Madagascar Cognac Cask Finish; Penelope Estate Collection Private Select Bourbon 10 Year | -4 gone
 2026-12-13 22:07 CST | +1 new: Doc Holliday Maple Pecan Flavored Whiskey Limited Release | -1 gone
+2026-12-16 00:20 CST | +4 new: Woodford Reserve Double Oaked Rye; Absolut Vodka; Barrell Craft Whiskey 22 Year Sweet Peat Black Label 142 Proof; Bookers Southern Thunder Batch 2026 03 127 3 | -4 gone
