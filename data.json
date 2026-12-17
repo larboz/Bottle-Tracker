@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-16T23:30:40Z",
+  "updated": "2026-12-17T00:00:39Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -437,11 +437,7 @@
       {
         "name": "Holladay Ancient Cave",
         "msrp": 45.0,
-        "lowest": {
-          "price": "$142.99",
-          "store": "Royal Food & Liquor",
-          "url": "https://royalfoodliquor.com/shop/product/ancient-cave-collection-straight-bourbon-whiskey/6a46d7df5bd06f972bfea615?option-id=e3f0860789a63708e1fbaab1c58ebb6b5a021a4e4ec35a5c80683ad1e420d187"
-        }
+        "lowest": null
       },
       {
         "name": "Starlight Sakura",
