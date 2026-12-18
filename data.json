@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-18T13:00:51Z",
+  "updated": "2026-12-18T13:30:41Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -142,6 +142,16 @@
       "since": "2026-12-12T22:00:43Z"
     },
     {
+      "name": "Redwood Empire The Hyperion",
+      "bottle": "Redwood Empire Hyperion",
+      "store": "Rockton Spirits",
+      "url": "https://rocktonspirits.com/shop/product/redwood-empire-the-hyperion/6a975045df76fef8912b35b5?option-id=1a4aa59c23c4fc6747ec3faece96a5afa55d312f7c8f60b47f1927f775de4a9e",
+      "image": "https://rocktonspirits.com/shop?ch-query=Redwood+Empire+Hyperion",
+      "price": "$99.99",
+      "size": "750 mL",
+      "since": "2026-12-18T13:30:41Z"
+    },
+    {
       "name": "Remus Repeal Reserve Bourbon 10 2026",
       "bottle": "Remus Repeal Reserve X",
       "store": "Gold Eagle",
@@ -160,16 +170,6 @@
       "price": "$89.99",
       "size": "750 mL",
       "since": "2026-09-28T19:41:18Z"
-    },
-    {
-      "name": "Remus Repeal Reserve Ix Bourbon",
-      "bottle": "Remus Repeal Reserve IX",
-      "store": "Garfield's Beverage",
-      "url": "https://garfieldsbeverage.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=351292a2f4732e006390b54b1fdfaa4f9ae743d957e3b00c4afad885e15ec157",
-      "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
-      "price": "$79.99",
-      "size": "750 mL",
-      "since": "2026-12-18T13:00:51Z"
     },
     {
       "name": "Remus Repeal Reserve Ix Bourbon",
@@ -365,7 +365,11 @@
       {
         "name": "Redwood Empire Hyperion",
         "msrp": 99.0,
-        "lowest": null
+        "lowest": {
+          "price": "$99.99",
+          "store": "Rockton Spirits",
+          "url": "https://rocktonspirits.com/shop/product/redwood-empire-the-hyperion/6a975045df76fef8912b35b5?option-id=1a4aa59c23c4fc6747ec3faece96a5afa55d312f7c8f60b47f1927f775de4a9e"
+        }
       },
       {
         "name": "Ten Pin",
