@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-19T01:00:29Z",
+  "updated": "2026-12-19T01:13:48Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -369,7 +369,11 @@
       {
         "name": "Tanager Cigar Blend",
         "msrp": 149.0,
-        "lowest": null
+        "lowest": {
+          "price": "$199.99",
+          "store": "Joe's Beverage Warehouse",
+          "url": "https://joesbev.com/shop/product/still-austin-bbn-tanager-cigar-blend/675735efec2ff774395154a5?option-id=240fefbda7b934b55b5db36f013c648d66129faed8ba1f92cb39a08a04cf3913"
+        }
       },
       {
         "name": "Maker's Mark Cellar Aged 2026",
