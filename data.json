@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-24T04:50:28Z",
+  "updated": "2026-12-24T19:23:06Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -140,6 +140,16 @@
       "price": "$99.99",
       "size": "750 mL",
       "since": "2026-12-18T13:30:41Z"
+    },
+    {
+      "name": "Remus Repeal Reserve Bourbon 10 2026",
+      "bottle": "Remus Repeal Reserve X",
+      "store": "Gold Eagle",
+      "url": "https://goldeaglewine.com/shop/product/remus-repeal-reserve-bourbon-10-2026/6a5fd8d074989eb8caa9bdba?option-id=e4a8e13e82070745ba09f7d0ddcc28f46a84960bf6e445fb3c0565825b80aeac",
+      "image": "https://cityhive-production-cdn.cityhive.net/product_details/6b243314df55615edbe287df/primary_image/large.png?sig=69846044819f3a97dd328117043501006aaa1e4c711c41ca22d2eda1d0d8fa5f",
+      "price": "$89.99",
+      "size": "750 mL",
+      "since": "2026-12-24T19:23:06Z"
     },
     {
       "name": "Remus Repeal Reserve Ix Bourbon",
@@ -439,8 +449,8 @@
         "msrp": 79.99,
         "lowest": {
           "price": "$89.99",
-          "store": "DD Smoke Spirits",
-          "url": "https://ddsmokespirits.com/shop/product/george-remus-repeal-reserve-x-series-straight-bourbon-whiskey/6a5fd8d074989eb8caa9bdba?option-id=9953f0a42f2c9bd29d955ab100de3013fab50531e93e42a970efe677dbca8054"
+          "store": "Gold Eagle",
+          "url": "https://goldeaglewine.com/shop/product/remus-repeal-reserve-bourbon-10-2026/6a5fd8d074989eb8caa9bdba?option-id=e4a8e13e82070745ba09f7d0ddcc28f46a84960bf6e445fb3c0565825b80aeac"
         }
       },
       {
