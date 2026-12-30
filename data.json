@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-29T20:37:16Z",
+  "updated": "2026-12-30T01:45:54Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -112,6 +112,16 @@
       "since": "2026-11-29T00:01:10Z"
     },
     {
+      "name": "Maker\u2019s Mark Cellar Aged 2026  Cask Strength 112.1 Proof 700ml",
+      "bottle": "Maker's Mark Cellar Aged 2026",
+      "store": "Hi Proof",
+      "url": "https://www.hiproof.com/products/maker-s-mark-cellar-aged-2026-bourbon-11-14-year-cask-strength-112-1-proof-700ml",
+      "image": "https://cdn.shopify.com/s/files/1/0851/0272/3373/files/makers-mark-cellar-aged-2026-cask-strength-1121-proof-700ml-8245890.jpg?v=1790987168",
+      "price": "$219.99",
+      "size": "700ml",
+      "since": "2026-12-30T01:45:54Z"
+    },
+    {
       "name": "OLD GRAND DAD BOURBON SINGLE BARREL KENTUCKY 114PF 7YR 750ML",
       "bottle": "Old Grand Dad Single Barrel",
       "store": "Remedy Liquor",
@@ -142,16 +152,6 @@
       "since": "2026-12-12T22:00:43Z"
     },
     {
-      "name": "Redwood Empire The Hyperion",
-      "bottle": "Redwood Empire Hyperion",
-      "store": "Rockton Spirits",
-      "url": "https://rocktonspirits.com/shop/product/redwood-empire-the-hyperion/6a975045df76fef8912b35b5?option-id=1a4aa59c23c4fc6747ec3faece96a5afa55d312f7c8f60b47f1927f775de4a9e",
-      "image": "https://cityhive-production-cdn.cityhive.net/products/6b32f224aecc5e2bed5b51fa/large.png",
-      "price": "$99.99",
-      "size": "750 mL",
-      "since": "2026-12-18T13:30:41Z"
-    },
-    {
       "name": "Remus Repeal Reserve Ix Bourbon",
       "bottle": "Remus Repeal Reserve IX",
       "store": "DD Smoke Spirits",
@@ -160,16 +160,6 @@
       "price": "$89.99",
       "size": "750 mL",
       "since": "2026-09-28T19:41:18Z"
-    },
-    {
-      "name": "Remus Repeal Reserve Ix Bourbon",
-      "bottle": "Remus Repeal Reserve IX",
-      "store": "Garfield's Beverage",
-      "url": "https://garfieldsbeverage.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=351292a2f4732e006390b54b1fdfaa4f9ae743d957e3b00c4afad885e15ec157",
-      "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
-      "price": "$79.99",
-      "size": "750 mL",
-      "since": "2026-12-29T20:37:16Z"
     },
     {
       "name": "Remus Repeal Reserve Ix Bourbon",
@@ -365,11 +355,7 @@
       {
         "name": "Redwood Empire Hyperion",
         "msrp": 99.0,
-        "lowest": {
-          "price": "$99.99",
-          "store": "Rockton Spirits",
-          "url": "https://rocktonspirits.com/shop/product/redwood-empire-the-hyperion/6a975045df76fef8912b35b5?option-id=1a4aa59c23c4fc6747ec3faece96a5afa55d312f7c8f60b47f1927f775de4a9e"
-        }
+        "lowest": null
       },
       {
         "name": "Ten Pin",
@@ -385,9 +371,9 @@
         "name": "Maker's Mark Cellar Aged 2026",
         "msrp": 175.0,
         "lowest": {
-          "price": "$249.99",
-          "store": "Remedy Liquor",
-          "url": "https://www.remedyliquor.com/products/makers-mark-bourbon-cellar-aged-2026-kentucky-11yr-700ml"
+          "price": "$219.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/maker-s-mark-cellar-aged-2026-bourbon-11-14-year-cask-strength-112-1-proof-700ml"
         }
       },
       {
