@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-30T08:58:28Z",
+  "updated": "2026-12-30T20:01:49Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -54,6 +54,16 @@
     {
       "name": "High Wire Jimmy Red Bottled In Bond",
       "bottle": "Jimmy Red Bottled in Bond",
+      "store": "DD Smoke Spirits",
+      "url": "https://ddsmokespirits.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=7a5f5c8b52c35873244b6e0c520a884082c93e3b6237a9a2199c65d711578f41",
+      "image": "https://cityhive-production-cdn.cityhive.net/products/68cf23148c6c444d471c0d93/large.png",
+      "price": "$84.99",
+      "size": "750 mL",
+      "since": "2026-10-29T21:12:57Z"
+    },
+    {
+      "name": "High Wire Jimmy Red Bottled In Bond",
+      "bottle": "Jimmy Red Bottled in Bond",
       "store": "Royal Food & Liquor",
       "url": "https://royalfoodliquor.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=5fc19ae440ffbc9c256464e926a2e0833e24a257e841ac0d0efc73615d18bb9f",
       "image": "https://cityhive-production-cdn.cityhive.net/products/68cf23148c6c444d471c0d93/large.png",
@@ -68,16 +78,6 @@
       "url": "https://joesbev.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=7a5f5c8b52c35873244b6e0c520a884082c93e3b6237a9a2199c65d711578f41",
       "image": "https://cityhive-production-cdn.cityhive.net/products/68cf23148c6c444d471c0d93/large.png",
       "price": "$74.99",
-      "size": "750 mL",
-      "since": "2026-10-29T21:12:57Z"
-    },
-    {
-      "name": "High Wire Jimmy Red Bottled In Bond",
-      "bottle": "Jimmy Red Bottled in Bond",
-      "store": "DD Smoke Spirits",
-      "url": "https://ddsmokespirits.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=7a5f5c8b52c35873244b6e0c520a884082c93e3b6237a9a2199c65d711578f41",
-      "image": "https://cityhive-production-cdn.cityhive.net/products/68cf23148c6c444d471c0d93/large.png",
-      "price": "$84.99",
       "size": "750 mL",
       "since": "2026-10-29T21:12:57Z"
     },
@@ -100,16 +100,6 @@
       "price": "$67.99",
       "size": "750ML",
       "since": "2026-11-29T00:01:10Z"
-    },
-    {
-      "name": "Maker\u2019s Mark Cellar Aged 2026  Cask Strength 112.1 Proof 700ml",
-      "bottle": "Maker's Mark Cellar Aged 2026",
-      "store": "Hi Proof",
-      "url": "https://www.hiproof.com/products/maker-s-mark-cellar-aged-2026-bourbon-11-14-year-cask-strength-112-1-proof-700ml",
-      "image": "https://cdn.shopify.com/s/files/1/0851/0272/3373/files/makers-mark-cellar-aged-2026-cask-strength-1121-proof-700ml-8245890.jpg?v=1790987168",
-      "price": "$219.99",
-      "size": "700ml",
-      "since": "2026-12-30T01:45:54Z"
     },
     {
       "name": "OLD GRAND DAD BOURBON SINGLE BARREL KENTUCKY 114PF 7YR 750ML",
@@ -144,22 +134,22 @@
     {
       "name": "Remus Repeal Reserve Ix Bourbon",
       "bottle": "Remus Repeal Reserve IX",
-      "store": "Joe's Beverage Warehouse",
-      "url": "https://joesbev.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3",
-      "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
-      "price": "$79.99",
-      "size": "750 mL",
-      "since": "2026-09-29T20:30:40Z"
-    },
-    {
-      "name": "Remus Repeal Reserve Ix Bourbon",
-      "bottle": "Remus Repeal Reserve IX",
       "store": "DD Smoke Spirits",
       "url": "https://ddsmokespirits.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3",
       "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
       "price": "$89.99",
       "size": "750 mL",
       "since": "2026-09-28T19:41:18Z"
+    },
+    {
+      "name": "Remus Repeal Reserve Ix Bourbon",
+      "bottle": "Remus Repeal Reserve IX",
+      "store": "Joe's Beverage Warehouse",
+      "url": "https://joesbev.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3",
+      "image": "https://cityhive-production-cdn.cityhive.net/products/68fbb1279074c43e2a26661e/large.png",
+      "price": "$79.99",
+      "size": "750 mL",
+      "since": "2026-09-29T20:30:40Z"
     },
     {
       "name": "Ry3 Cigar Series Cask Strength",
@@ -361,9 +351,9 @@
         "name": "Maker's Mark Cellar Aged 2026",
         "msrp": 175.0,
         "lowest": {
-          "price": "$219.99",
-          "store": "Hi Proof",
-          "url": "https://www.hiproof.com/products/maker-s-mark-cellar-aged-2026-bourbon-11-14-year-cask-strength-112-1-proof-700ml"
+          "price": "$249.99",
+          "store": "Remedy Liquor",
+          "url": "https://www.remedyliquor.com/products/makers-mark-bourbon-cellar-aged-2026-kentucky-11yr-700ml"
         }
       },
       {
