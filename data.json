@@ -1,5 +1,5 @@
 {
-  "updated": "2027-01-01T08:52:25Z",
+  "updated": "2027-01-01T20:39:55Z",
   "items": [
     {
       "name": "George Remus Repeal Reserve Bourbon Viii",
@@ -425,9 +425,9 @@
         "name": "Remus Repeal Reserve IX",
         "msrp": 99.99,
         "lowest": {
-          "price": "$79.99",
-          "store": "Joe's Beverage Warehouse",
-          "url": "https://joesbev.com/shop/product/remus-repeal-reserve-ix-bourbon/6893d3e438d34f10b62aff46?option-id=d866855edf68e212c349771824ac761d56263897e2770cf0a109c2d7eff45fe3"
+          "price": "$42.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/george-remus-repeal-reserve-series-ix-straight-bourbon-whiskey-remus-indiana-usa-750ml"
         }
       },
       {
@@ -443,9 +443,9 @@
         "name": "Penelope Cigar Sessions Chapter 2",
         "msrp": 79.99,
         "lowest": {
-          "price": "$84.99",
-          "store": "Gold Eagle",
-          "url": "https://goldeaglewine.com/shop/product/penelope-cigar-sessions-chapter-2/6a7e66346dc4c745eb620009?option-id=41d912fad0ca950b81cf9ae2c215c13ffb0f0be1e53709ea4695d8f1924e2d0c"
+          "price": "$64.99",
+          "store": "Hi Proof",
+          "url": "https://www.hiproof.com/products/penelope-cigar-sessions-chapter-02-750ml-spend-get-it"
         }
       },
       {
@@ -489,9 +489,9 @@
         "name": "Jimmy Red Bottled in Bond",
         "msrp": 79.99,
         "lowest": {
-          "price": "$72.99",
-          "store": "Rockton Spirits",
-          "url": "https://rocktonspirits.com/shop/product/high-wire-jimmy-red-bottled-in-bond/6605e8abe2f61c2247ffa862?option-id=1a7a425a973218f6b15e72d29c21cc2461c85e2e3f5130fadb0709cdac11c919"
+          "price": "$67.99",
+          "store": "Remedy Liquor",
+          "url": "https://www.remedyliquor.com/products/jimmy-red-bourbon-straight-bottled-in-bond-south-carolina-750ml"
         }
       },
       {
