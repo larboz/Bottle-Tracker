@@ -118,3 +118,4 @@
 2026-12-28 22:48 CST | +1 new: Angels Envy Distiller Pick Madeira Finish 110 Proof | -1 gone
 2026-12-29 14:37 CST | +5 new: Don Julio 1942 Extra Anejo Tequila; Don Julio 1942 The Year Of The Goat 2027 Limited Edition; El Tequileno Blanco Tequila; El Tequileno Reposado Tequila; Four Square Lyonesse Rum 16 Year Mythical Cities | -5 gone
 2026-12-31 14:24 CST | +2 new: Chartreuse Green Liqueur; Kahlua French Vanilla Coffee Liqueur | -2 gone
+2026-12-31 19:30 CST | +2 new: Aberfeldy 18 Year Sangiovese Red Cask Single Malt Scotch; Chattanooga Whiskey Alpha Batch Purple | -2 gone
